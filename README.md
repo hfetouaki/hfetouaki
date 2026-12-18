@@ -1,16 +1,57 @@
-## Hi there 👋
+# 👋 Bonjour, je suis Hiba Fetouaki
 
-<!--
-**hfetouaki/hfetouaki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Étudiante en deuxième année de **BUT Informatique** à l'IUT de Saint-Dié-des-Vosges (Université de Lorraine).
 
-Here are some ideas to get you started:
+💻 Je m'intéresse au développement informatique et particulièrement à la **cybersécurité**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Mon objectif est de développer mes compétences techniques à travers des projets pratiques et de trouver une alternance dans le domaine de l'informatique.
+
+
+
+## 🛠️ Compétences techniques
+
+### Langages de programmation
+- Java
+- C
+- PHP
+- JavaScript
+
+### Développement web
+- HTML
+- CSS
+
+### Bases de données
+- SQL
+- MySQL
+
+### Environnement et outils
+- Linux
+- Git et GitHub
+- Visual Studio Code
+- IntelliJ IDEA
+
+
+
+## 🔐 Centres d'intérêt
+
+- Cybersécurité
+- Sécurité des applications
+- Réseaux informatiques
+- Systèmes Linux
+- Développement logiciel
+
+
+
+## 🚀 Mes projets
+
+
+
+
+
+## 📫 Me retrouver
+
+- GitHub : [@hfetouaki](https://github.com/hfetouaki)
+
+
+
+⭐ Merci de visiter mon profil !
